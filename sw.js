@@ -1,6 +1,6 @@
 /* Service worker: lets the apps open offline and load fast.
    Bump CACHE when you change any of the files below so phones pick up the update. */
-const CACHE = "dunigan-v1";
+const CACHE = "dunigan-v2";
 const FILES = [
   "./",
   "index.html",

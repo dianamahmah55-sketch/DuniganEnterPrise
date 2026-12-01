@@ -91,8 +91,8 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--gold)}
         <select id="cPlan">
           <option value="none">No plan (pay as you go)</option>
           <option value="home">Home Care, $29/mo</option>
-          <option value="business">Business Essentials, $99/mo</option>
-          <option value="complete">Business Complete, $300/mo</option>
+          <option value="business">Business Essentials, $199/mo</option>
+          <option value="complete">Business Complete, from $450/mo</option>
         </select>
         <label for="cNotes">Notes</label><textarea id="cNotes" rows="3" maxlength="500"></textarea>
         <div class="actions"><button class="b gold" type="submit">SAVE</button><button class="b dark" type="button" id="cCancel">CANCEL</button></div>
@@ -162,8 +162,8 @@ input:focus,select:focus,textarea:focus{outline:2px solid var(--gold)}
 var PLANS = {
   none:     { label: "No plan", price: 0 },
   home:     { label: "Home Care", price: 29 },
-  business: { label: "Business Essentials", price: 99 },
-  complete: { label: "Business Complete", price: 300 }
+  business: { label: "Business Essentials", price: 199 },
+  complete: { label: "Business Complete", price: 450 }
 };
 var GOAL_YEAR = 200000;
 var KEY = "dunigan-owner-v1";
